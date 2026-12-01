@@ -37,8 +37,15 @@ npm run build
 
 This repository includes `netlify.toml` and `public/_redirects` pre-configured for Vite SPA hosting (`command = "npm run build"`, `publish = "dist"`):
 
-- **Via GitHub**: Connect your GitHub repository in Netlify — build settings and SPA redirects are detected automatically from `netlify.toml`.
-- **Via Manual Drop**: Run `npm run build` locally and upload the generated `dist/` folder (not the project root) to Netlify Drop.
+- **Via GitHub**: Connect your GitHub repository in Netlify — build settings and SPA redirects are detected automatically from `netlify.toml`. Ensure `Base directory` is empty and `Publish directory` is `dist` in Netlify Site Settings.
+- **Via Manual Drop**: Run `npm run build` locally and upload ONLY the generated `dist/` folder (not the project root) to Netlify Drop.
+
+## Deploy to GitHub Pages
+
+This repository includes `.github/workflows/deploy.yml` and `base: './'` in `vite.config.ts`:
+
+1. Push to the `main` branch on GitHub.
+2. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (do not select `Deploy from a branch`, or GitHub will serve uncompiled `/src/main.tsx` and show a blank page).
 
 
 ## Project Structure
