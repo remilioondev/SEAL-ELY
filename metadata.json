@@ -1,0 +1,6 @@
+{
+  "name": "SEALROUTE — Private Dark Pool & Stealth Router",
+  "description": "Private dark pool and stealth execution router on Elysium connected to HYPE and Montra liquidity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
